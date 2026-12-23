@@ -50,7 +50,7 @@ const Footer = () => {
                   alt="PGT Global Network Logo"
                   className="w-11 h-11 object-contain"
                   style={{
-                    filter: 'drop-shadow(0 2px 10px rgba(99,102,241,0.3))'
+                    filter: 'brightness(0) invert(1) drop-shadow(0 2px 8px rgba(99,102,241,0.25))'
                   }}
                 />
                 <span className="text-xl font-extrabold tracking-tight bg-gradient-to-r from-white to-slate-200 bg-clip-text text-transparent">
