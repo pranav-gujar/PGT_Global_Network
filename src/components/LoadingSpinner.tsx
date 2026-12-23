@@ -61,9 +61,9 @@ const LoadingSpinner = () => {
           {/* Focal Logo */}
           <div className="relative w-20 h-20 bg-card border border-border rounded-3xl flex items-center justify-center shadow-xl shadow-slate-100/50 dark:shadow-none hover:scale-105 transition-transform duration-300 overflow-hidden">
             <img 
-              src="/PGT New Logo Transparent.png" 
+              src="/pgt-3d-logo.png" 
               alt="PGT Logo" 
-              className="w-12 h-12 object-contain animate-[pulse_3s_ease-in-out_infinite]"
+              className="w-14 h-14 object-contain animate-[pulse_3s_ease-in-out_infinite]"
             />
             {/* Gloss shine reflection */}
             <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent w-[50%] h-full -skew-x-12 animate-loader-shimmer" />

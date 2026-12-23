@@ -1,6 +1,6 @@
 export const BASE_URL = 'https://pgtglobalnetwork.com';
 export const ORG_NAME = 'PGT Global Network';
-export const ORG_LOGO = `${BASE_URL}/PGT%20New%20Logo%20Transparent.png`;
+export const ORG_LOGO = `${BASE_URL}/pgt-3d-logo.png`;
 
 export interface BreadcrumbItem {
   name: string;

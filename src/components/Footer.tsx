@@ -46,11 +46,11 @@ const Footer = () => {
             <div className="space-y-6">
               <div className="flex items-center space-x-3">
                 <img
-                  src="/PGT New Logo Transparent.png"
+                  src="/pgt-3d-logo.png"
                   alt="PGT Global Network Logo"
-                  className="w-10 h-10"
+                  className="w-11 h-11 object-contain"
                   style={{
-                    filter: 'brightness(0) invert(1) drop-shadow(0 2px 8px rgba(99,102,241,0.25))'
+                    filter: 'drop-shadow(0 2px 10px rgba(99,102,241,0.3))'
                   }}
                 />
                 <span className="text-xl font-extrabold tracking-tight bg-gradient-to-r from-white to-slate-200 bg-clip-text text-transparent">

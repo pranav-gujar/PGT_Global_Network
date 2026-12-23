@@ -152,13 +152,13 @@ const Navbar = () => {
             <div className="flex items-center flex-shrink-0">
               <Link to="/" aria-label="PGT Global Network Homepage" className="flex items-center space-x-2 whitespace-nowrap">
                 <img 
-                  src="/PGT New Logo Transparent.png" 
+                  src="/pgt-3d-logo.png" 
                   alt="PGT Global Network Logo" 
-                  className={`transition-all duration-300 filter drop-shadow-md ${
-                    scrolled ? 'w-8 h-8' : 'w-10 h-10'
+                  className={`transition-all duration-300 object-contain ${
+                    scrolled ? 'w-9 h-9' : 'w-11 h-11'
                   }`}
                   style={{
-                    filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.1))'
+                    filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.14))'
                   }}
                 />
                 <span className={`font-bold text-gray-900 dark:text-white transition-all duration-300 ${
