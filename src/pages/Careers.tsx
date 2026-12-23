@@ -582,7 +582,7 @@ const Careers = () => {
                   {/* CTA Button - Direct External Link */}
                   <div className="pt-2 relative z-10">
                     <a
-                      href="https://docs.google.com/forms/d/e/1FAIpQLSftcJxHfGfY29pYBliDi__zniohipKYHq9zggpxKmM4FpsepQ/viewform?usp=dialog"
+                      href="https://internship.pgtglobalnetwork.com"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-full group/btn relative overflow-hidden bg-gradient-to-r from-blue-600 via-blue-600 to-indigo-600 text-white px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl font-semibold text-xs sm:text-sm hover:shadow-lg hover:shadow-blue-500/25 active:scale-[0.98] hover:scale-[1.01] transition-all duration-300 inline-flex items-center justify-center gap-2"
