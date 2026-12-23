@@ -45,53 +45,63 @@ const Programs = () => {
     switch (id) {
       case 'd3':
         return {
-          badge: 'bg-indigo-50/10 dark:bg-indigo-950/20 text-indigo-700 dark:text-indigo-400 border border-indigo-200/20 hover:bg-indigo-100/20',
-          glow: 'from-indigo-500/[0.03]',
-          iconText: 'text-indigo-600 dark:text-indigo-400',
-          iconBg: 'bg-indigo-50/10 dark:bg-indigo-950/30',
-          shadow: 'hover:shadow-indigo-500/[0.04]',
-          bullet: 'bg-indigo-500',
-          border: 'hover:border-indigo-500/30'
+          badge: 'bg-blue-50 dark:bg-blue-950/30 text-blue-700 dark:text-blue-300 border border-blue-200/80 dark:border-blue-800/50 hover:bg-blue-100/70 dark:hover:bg-blue-900/40',
+          glow: 'from-blue-500/[0.06] via-amber-400/[0.03]',
+          iconText: 'text-blue-600 dark:text-blue-400',
+          iconBg: 'bg-blue-50 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/40',
+          shadow: 'hover:shadow-blue-500/10',
+          bullet: 'bg-amber-500',
+          border: 'hover:border-blue-500/40',
+          logoBox: 'bg-gradient-to-br from-blue-50/60 via-white to-amber-50/50 border-blue-200/70 dark:border-blue-800/40',
+          button: 'from-blue-600 to-indigo-600 hover:shadow-blue-500/25'
         };
       case 'voa':
         return {
-          badge: 'bg-blue-50/10 dark:bg-blue-950/20 text-blue-700 dark:text-blue-400 border border-blue-200/20 hover:bg-blue-100/20',
-          glow: 'from-blue-500/[0.03]',
-          iconText: 'text-blue-600 dark:text-blue-400',
-          iconBg: 'bg-blue-50/10 dark:bg-blue-950/30',
-          shadow: 'hover:shadow-blue-500/[0.04]',
-          bullet: 'bg-blue-500',
-          border: 'hover:border-blue-500/30'
+          badge: 'bg-teal-50 dark:bg-teal-950/30 text-teal-700 dark:text-teal-300 border border-teal-200/80 dark:border-teal-800/50 hover:bg-teal-100/70 dark:hover:bg-teal-900/40',
+          glow: 'from-teal-500/[0.06] via-cyan-400/[0.03]',
+          iconText: 'text-teal-600 dark:text-teal-400',
+          iconBg: 'bg-teal-50 dark:bg-teal-950/40 border border-teal-200/80 dark:border-teal-800/40',
+          shadow: 'hover:shadow-teal-500/10',
+          bullet: 'bg-cyan-500',
+          border: 'hover:border-teal-500/40',
+          logoBox: 'bg-gradient-to-br from-teal-50/60 via-white to-cyan-50/50 border-teal-200/70 dark:border-teal-800/40',
+          button: 'from-teal-600 to-cyan-600 hover:shadow-teal-500/25'
         };
       case 'seminarix':
         return {
-          badge: 'bg-purple-50/10 dark:bg-purple-950/20 text-purple-700 dark:text-purple-400 border border-purple-200/20 hover:bg-purple-100/20',
-          glow: 'from-purple-500/[0.03]',
-          iconText: 'text-purple-600 dark:text-purple-400',
-          iconBg: 'bg-purple-50/10 dark:bg-purple-950/30',
-          shadow: 'hover:shadow-purple-500/[0.04]',
-          bullet: 'bg-purple-500',
-          border: 'hover:border-purple-500/30'
+          badge: 'bg-blue-50 dark:bg-slate-900/60 text-blue-800 dark:text-blue-300 border border-blue-200/80 dark:border-blue-800/50 hover:bg-blue-100/70 dark:hover:bg-slate-800/70',
+          glow: 'from-blue-600/[0.06] via-slate-500/[0.03]',
+          iconText: 'text-blue-700 dark:text-blue-400',
+          iconBg: 'bg-blue-50 dark:bg-blue-950/40 border border-blue-200/80 dark:border-blue-800/40',
+          shadow: 'hover:shadow-blue-600/10',
+          bullet: 'bg-blue-700',
+          border: 'hover:border-blue-600/40',
+          logoBox: 'bg-gradient-to-br from-blue-50/60 via-white to-slate-100/60 border-blue-200/70 dark:border-blue-800/40',
+          button: 'from-blue-700 to-slate-900 hover:shadow-blue-600/25'
         };
       case 'motivminds':
         return {
-          badge: 'bg-pink-50/10 dark:bg-pink-950/20 text-pink-700 dark:text-pink-400 border border-pink-200/20 hover:bg-pink-100/20',
-          glow: 'from-pink-500/[0.03]',
-          iconText: 'text-pink-600 dark:text-pink-400',
-          iconBg: 'bg-pink-50/10 dark:bg-pink-950/30',
-          shadow: 'hover:shadow-pink-500/[0.04]',
-          bullet: 'bg-pink-500',
-          border: 'hover:border-pink-500/30'
+          badge: 'bg-rose-50 dark:bg-rose-950/30 text-rose-700 dark:text-rose-300 border border-rose-200/80 dark:border-rose-800/50 hover:bg-rose-100/70 dark:hover:bg-rose-900/40',
+          glow: 'from-rose-500/[0.06] via-orange-400/[0.04]',
+          iconText: 'text-rose-600 dark:text-rose-400',
+          iconBg: 'bg-rose-50 dark:bg-rose-950/40 border border-rose-200/80 dark:border-rose-800/40',
+          shadow: 'hover:shadow-rose-500/10',
+          bullet: 'bg-orange-500',
+          border: 'hover:border-rose-500/40',
+          logoBox: 'bg-gradient-to-br from-rose-50/60 via-white to-orange-50/50 border-rose-200/70 dark:border-rose-800/40',
+          button: 'from-rose-600 to-orange-500 hover:shadow-rose-500/25'
         };
       case 'hed':
         return {
-          badge: 'bg-emerald-50/10 dark:bg-emerald-950/20 text-emerald-700 dark:text-emerald-400 border border-emerald-200/20 hover:bg-emerald-100/20',
-          glow: 'from-emerald-500/[0.03]',
+          badge: 'bg-emerald-50 dark:bg-emerald-950/30 text-emerald-700 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-800/50 hover:bg-emerald-100/70 dark:hover:bg-emerald-900/40',
+          glow: 'from-emerald-500/[0.06] via-amber-400/[0.04]',
           iconText: 'text-emerald-600 dark:text-emerald-400',
-          iconBg: 'bg-emerald-50/10 dark:bg-emerald-950/30',
-          shadow: 'hover:shadow-emerald-500/[0.04]',
-          bullet: 'bg-emerald-500',
-          border: 'hover:border-emerald-500/30'
+          iconBg: 'bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200/80 dark:border-emerald-800/40',
+          shadow: 'hover:shadow-emerald-500/10',
+          bullet: 'bg-amber-500',
+          border: 'hover:border-emerald-500/40',
+          logoBox: 'bg-gradient-to-br from-emerald-50/60 via-white to-amber-50/50 border-emerald-200/70 dark:border-emerald-800/40',
+          button: 'from-emerald-600 to-green-600 hover:shadow-emerald-500/25'
         };
       default:
         return {
@@ -101,7 +111,9 @@ const Programs = () => {
           iconBg: 'bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200/80 dark:border-indigo-800/40 shadow-sm shadow-indigo-500/10',
           shadow: 'hover:shadow-indigo-500/[0.04]',
           bullet: 'bg-indigo-500',
-          border: 'hover:border-indigo-500/30'
+          border: 'hover:border-indigo-500/30',
+          logoBox: 'bg-white border-border',
+          button: 'from-indigo-600 to-blue-600 hover:shadow-indigo-500/25'
         };
     }
   };
@@ -275,16 +287,15 @@ const Programs = () => {
                     {/* Subtle Theme Radial Glow */}
                     <div className={`absolute -inset-[1px] bg-gradient-to-br ${theme.glow} to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none`} />
 
-                    <div className="flex-1 w-full overflow-hidden rounded-2xl border border-border relative group">
+                    <div className={`flex-1 w-full overflow-hidden rounded-2xl border relative group ${theme.logoBox} flex items-center justify-center h-80 sm:h-96 shadow-inner`}>
                       <img
                         src={program.image}
                         alt={program.name}
-                        className="w-full h-96 object-cover group-hover:scale-[1.04] group-hover:rotate-[0.5deg] transition-all duration-700 ease-out"
+                        className="w-full h-full object-contain p-8 sm:p-10 group-hover:scale-[1.04] transition-all duration-500 ease-out"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                       
                       {/* Floating Duration Pill */}
-                      <div className="absolute top-4 right-4 bg-card/90 backdrop-blur-md border border-border shadow-sm px-3.5 py-1.5 rounded-full text-[10px] font-bold text-foreground tracking-wider uppercase select-none">
+                      <div className="absolute top-4 right-4 bg-white/95 dark:bg-slate-900/90 backdrop-blur-md border border-border shadow-sm px-3.5 py-1.5 rounded-full text-[10px] font-bold text-foreground tracking-wider uppercase select-none">
                         ⏱️ {program.duration}
                       </div>
                     </div>
@@ -331,7 +342,7 @@ const Programs = () => {
                         </div>
                       </div>
                       
-                      <span className="group/btn relative overflow-hidden bg-gradient-to-r from-indigo-600 to-blue-600 text-white px-8 py-3.5 rounded-xl font-semibold hover:shadow-lg hover:shadow-indigo-500/25 active:scale-[0.98] hover:scale-[1.02] transform transition-all duration-300 inline-flex items-center justify-center gap-2 w-full sm:w-auto">
+                      <span className={`group/btn relative overflow-hidden bg-gradient-to-r ${theme.button} text-white px-8 py-3.5 rounded-xl font-semibold hover:shadow-lg active:scale-[0.98] hover:scale-[1.02] transform transition-all duration-300 inline-flex items-center justify-center gap-2 w-full sm:w-auto`}>
                         <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover/btn:animate-shimmer-btn pointer-events-none" />
                         {t('programs.learnMore')}
                         <ArrowRight className="h-4 w-4 transition-transform group-hover/btn:translate-x-1 duration-300" />

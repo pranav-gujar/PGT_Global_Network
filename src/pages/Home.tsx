@@ -279,13 +279,12 @@ const Home = () => {
                   to={`/programs/${program.id}`}
                   className="bg-card border border-border rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-slate-900/10 hover:border-indigo-500/20 hover:-translate-y-2 transform transition-all duration-300 group flex flex-col h-full justify-between cursor-pointer no-underline text-left"
                 >
-                  <div className="overflow-hidden relative h-52 bg-muted/30">
+                  <div className="overflow-hidden relative h-52 bg-white flex items-center justify-center p-6 border-b border-border/60">
                     <img
                       src={program.image}
                       alt={program.name}
-                      className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-700 ease-out"
+                      className="w-full h-full object-contain group-hover:scale-[1.05] transition-transform duration-500 ease-out"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   </div>
                   <div className="p-8 flex-grow flex flex-col justify-between">
                     <div>

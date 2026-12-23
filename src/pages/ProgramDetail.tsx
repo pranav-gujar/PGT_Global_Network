@@ -339,11 +339,13 @@ const ProgramDetail = () => {
                   {/* Subtle Orbit Line */}
                   <div className="absolute w-60 h-60 border border-dashed border-border/60 rounded-full animate-[spin_30s_linear_infinite]" />
 
-                  <img
-                    src={program.image}
-                    alt={translatedName}
-                    className="w-40 h-40 object-contain relative z-10 transition-transform duration-500 group-hover:scale-105 filter drop-shadow-lg"
-                  />
+                  <div className="relative z-10 bg-white rounded-2xl p-4 shadow-lg border border-slate-100">
+                    <img
+                      src={program.image}
+                      alt={translatedName}
+                      className="w-40 h-40 object-contain transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
                 </div>
               </div>
 
