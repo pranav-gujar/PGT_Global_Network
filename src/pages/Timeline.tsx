@@ -242,13 +242,13 @@ const Timeline = () => {
                             <div className="text-lg sm:text-xl font-black text-indigo-600 dark:text-indigo-400">
                               <CountUpNumber end={event.stats.participants} suffix="+" duration={2000} />
                             </div>
-                            <div className="text-[10px] font-bold text-muted-foreground/60 uppercase mt-1">{t('navbar.programs') === 'navbar.programs' ? 'Participants' : t('navbar.programs')}</div>
+                            <div className="text-[10px] font-bold text-muted-foreground/60 uppercase mt-1">{getTranslation('timeline.stats.participants', 'Participants')}</div>
                           </div>
                           <div className="text-center border-x border-border/60">
                             <div className="text-lg sm:text-xl font-black text-emerald-600 dark:text-emerald-400">
                               <CountUpNumber end={event.stats.programs} duration={2000} />
                             </div>
-                            <div className="text-[10px] font-bold text-muted-foreground/60 uppercase mt-1">{t('programs.durationTitle').replace(/\[.*?\]\s*/g, '') === 'programs.durationTitle' ? 'Programs' : t('programs.durationTitle')}</div>
+                            <div className="text-[10px] font-bold text-muted-foreground/60 uppercase mt-1">{t('navbar.programs') === 'navbar.programs' ? 'Programs' : t('navbar.programs')}</div>
                           </div>
                           <div className="text-center">
                             <div className="text-lg sm:text-xl font-black text-purple-600 dark:text-purple-400">
