@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { Suspense, lazy, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation, useNavigate } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import { AuthProvider } from './contexts/AuthContext';
@@ -7,7 +7,6 @@ import { LanguageProvider } from './contexts/LanguageContext';
 import { useScrollToTop } from './hooks/useScrollToTop';
 import { usePageLoading } from './hooks/usePageLoading';
 import { supabase } from './lib/supabase';
-import AnnouncementBar from './components/AnnouncementBar';
 import AnimatedBackground from './components/AnimatedBackground';
 import LoadingSpinner from './components/LoadingSpinner';
 import Navbar from './components/Navbar';
@@ -15,37 +14,39 @@ import ScrollToTop from './components/ScrollToTop';
 import CookieConsent from './components/CookieConsent';
 import PgtAssistant from './components/PgtAssistant';
 import Home from './pages/Home';
-import About from './pages/About';
-import Programs from './pages/Programs';
-import Timeline from './pages/Timeline';
-import Impact from './pages/Impact';
-import Gallery from './pages/Gallery';
-import Articles from './pages/Articles';
-import ArticleDetail from './pages/ArticleDetail';
-import Careers from './pages/Careers';
-import Contact from './pages/Contact';
-import ProgramDetail from './pages/ProgramDetail';
-import FAQ from './pages/FAQ';
-import Privacy from './pages/Privacy';
-import Terms from './pages/Terms';
-import Dashboard from './pages/Dashboard';
-import Apply from './pages/Apply';
-import Ventures from './pages/Ventures';
 import Footer from './components/Footer';
-import NotFound from './pages/NotFound';
-import ErrorPage from './pages/ErrorPage';
 import ErrorBoundary from './components/ErrorBoundary';
-
-// Auth Pages & Route Protection
-import SignIn from './pages/auth/SignIn';
-import SignUp from './pages/auth/SignUp';
-import ForgotPassword from './pages/auth/ForgotPassword';
-import ResetPassword from './pages/auth/ResetPassword';
-import VerifyEmail from './pages/auth/VerifyEmail';
 import ProtectedRoute from './components/ProtectedRoute';
 
-// Admin Portal Root
-import AdminRoot from './admin/AdminRoot';
+// Lazy-loaded pages for route-level code splitting
+const About = lazy(() => import('./pages/About'));
+const Programs = lazy(() => import('./pages/Programs'));
+const Timeline = lazy(() => import('./pages/Timeline'));
+const Impact = lazy(() => import('./pages/Impact'));
+const Gallery = lazy(() => import('./pages/Gallery'));
+const Articles = lazy(() => import('./pages/Articles'));
+const ArticleDetail = lazy(() => import('./pages/ArticleDetail'));
+const Careers = lazy(() => import('./pages/Careers'));
+const Contact = lazy(() => import('./pages/Contact'));
+const ProgramDetail = lazy(() => import('./pages/ProgramDetail'));
+const FAQ = lazy(() => import('./pages/FAQ'));
+const Privacy = lazy(() => import('./pages/Privacy'));
+const Terms = lazy(() => import('./pages/Terms'));
+const Dashboard = lazy(() => import('./pages/Dashboard'));
+const Apply = lazy(() => import('./pages/Apply'));
+const Ventures = lazy(() => import('./pages/Ventures'));
+const NotFound = lazy(() => import('./pages/NotFound'));
+const ErrorPage = lazy(() => import('./pages/ErrorPage'));
+
+// Auth Pages
+const SignIn = lazy(() => import('./pages/auth/SignIn'));
+const SignUp = lazy(() => import('./pages/auth/SignUp'));
+const ForgotPassword = lazy(() => import('./pages/auth/ForgotPassword'));
+const ResetPassword = lazy(() => import('./pages/auth/ResetPassword'));
+const VerifyEmail = lazy(() => import('./pages/auth/VerifyEmail'));
+
+// Admin Portal Root (loaded only on /admin/*)
+const AdminRoot = lazy(() => import('./admin/AdminRoot'));
 
 const AppContent = () => {
   useScrollToTop();
@@ -86,7 +87,8 @@ const AppContent = () => {
       {isPublicChrome && <Navbar />}
       <main id="main-content" tabIndex={-1} className="outline-none">
         <ErrorBoundary>
-          <Routes>
+          <Suspense fallback={<LoadingSpinner />}>
+            <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/programs" element={<Programs />} />
@@ -121,7 +123,8 @@ const AppContent = () => {
             {/* Error and fallback routes */}
             <Route path="/error" element={<ErrorPage />} />
             <Route path="*" element={<NotFound />} />
-          </Routes>
+            </Routes>
+          </Suspense>
         </ErrorBoundary>
       </main>
       {isPublicChrome && <Footer />}
