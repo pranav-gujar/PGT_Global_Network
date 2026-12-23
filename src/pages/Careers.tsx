@@ -410,190 +410,209 @@ const Careers = () => {
           </AnimatedCard>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-stretch">
-            {/* Mentorship Program Card */}
+            {/* Mentorship Program Card (Royal Violet Theme) */}
             <AnimatedCard animation="fadeIn">
-              <div className="bg-card border border-border rounded-2xl sm:rounded-3xl shadow-xl shadow-slate-950/5 dark:shadow-none hover:border-indigo-500/30 hover:shadow-2xl hover:shadow-indigo-500/10 hover:-translate-y-1.5 transition-all duration-300 relative overflow-hidden group flex flex-col justify-between h-full">
+              <div className="bg-card border border-border rounded-2xl sm:rounded-3xl shadow-xl shadow-slate-950/5 dark:shadow-none hover:border-purple-500/40 dark:hover:border-purple-500/50 hover:shadow-2xl hover:shadow-purple-500/10 hover:-translate-y-1.5 transition-all duration-300 relative overflow-hidden group flex flex-col justify-between h-full">
                 {/* Top Accent Gradient Bar */}
-                <div className="h-1.5 w-full bg-gradient-to-r from-indigo-600 via-indigo-500 to-blue-600" />
-                
-                {/* Ambient glow */}
-                <div className="absolute top-0 right-0 w-64 h-64 bg-indigo-500/5 rounded-full blur-3xl pointer-events-none group-hover:opacity-100 opacity-40 transition-opacity duration-500" />
+                <div className="h-1.5 w-full bg-gradient-to-r from-[#6D00CC] via-purple-500 to-violet-500" />
 
-                <div className="p-5 sm:p-8 md:p-10 flex flex-col justify-between flex-grow">
+                {/* Ambient glow */}
+                <div className="absolute top-0 right-0 w-64 h-64 bg-purple-500/5 dark:bg-purple-500/10 rounded-full blur-3xl pointer-events-none group-hover:opacity-100 opacity-50 transition-opacity duration-500" />
+
+                <div className="p-5 sm:p-8 md:p-10 flex flex-col justify-between flex-grow relative z-10">
                   <div>
-                    {/* Badge row */}
-                    <div className="flex flex-wrap items-center justify-between gap-2 mb-5 sm:mb-6">
-                      <span className="inline-flex items-center gap-1.5 bg-indigo-50 dark:bg-indigo-950/30 text-indigo-700 dark:text-indigo-400 text-[11px] sm:text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider border border-indigo-200/40 dark:border-indigo-800/40">
-                        <GraduationCap className="h-3.5 w-3.5" />
-                        Mentorship Program
-                      </span>
-                      <span className="text-[10px] sm:text-xs font-semibold text-muted-foreground/60 uppercase tracking-wider">PGT Learning</span>
+                    {/* Branded Logo & Badge Row */}
+                    <div className="flex flex-wrap items-center justify-between gap-3 mb-5 sm:mb-6">
+                      <div className="flex items-center gap-3">
+                        <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white dark:bg-slate-900/80 border border-purple-200/60 dark:border-purple-700/50 shadow-md shadow-purple-500/10 flex items-center justify-center p-2 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                          <img
+                            src="/programs/pgt-mentorship-logo.png"
+                            alt="PGT Mentorship"
+                            className="w-full h-full object-contain"
+                          />
+                        </div>
+                        <div>
+                          <span className="inline-flex items-center gap-1.5 bg-purple-50 dark:bg-purple-950/30 text-[#6D00CC] dark:text-purple-400 text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider border border-purple-200/50 dark:border-purple-800/40">
+                            <GraduationCap className="h-3 w-3" />
+                            Mentorship Program
+                          </span>
+                          <div className="text-[11px] font-semibold text-purple-600/80 dark:text-purple-400/80 uppercase tracking-widest mt-1">
+                            Guided Growth
+                          </div>
+                        </div>
+                      </div>
                     </div>
 
                     {/* Header */}
-                    <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-foreground mb-2.5 sm:mb-3 tracking-tight group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors duration-300">
-                      {getTranslation("careers.mentorshipTitle", "Explore Mentorship Program")}
+                    <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-foreground mb-2.5 sm:mb-3 tracking-tight group-hover:text-[#6D00CC] dark:group-hover:text-purple-400 transition-colors duration-300">
+                      {getTranslation("careers.mentorshipTitle", "PGT Mentorship Program")}
                     </h3>
 
                     {/* Intro */}
                     <p className="text-muted-foreground text-xs sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8 font-normal">
-                      Structured mentorship designed to support learners from <span className="font-semibold text-indigo-600 dark:text-indigo-400">any educational background</span>,
-                      helping them gain clarity, confidence, and real-world skills.
+                      A structured self-paced learning journey designed to bridge theory and practical application for learners from <span className="font-semibold text-[#6D00CC] dark:text-purple-400">any educational background</span>.
                     </p>
 
                     {/* Feature Items List */}
                     <div className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
-                      
                       {/* Feature 1 */}
-                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-indigo-500/20 transition-all duration-300">
-                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-200/30 dark:border-indigo-800/30 flex-shrink-0 mt-0.5">
+                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-purple-500/25 transition-all duration-300">
+                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-purple-50 dark:bg-purple-950/50 text-[#6D00CC] dark:text-purple-400 border border-purple-200/30 dark:border-purple-800/30 flex-shrink-0 mt-0.5">
                           <BookOpen className="h-4 w-4 sm:h-5 sm:w-5" />
                         </div>
                         <div>
-                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">150+ Specialized Domains</h4>
+                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">330+ Specialized Domains</h4>
                           <p className="text-muted-foreground text-[11px] sm:text-xs leading-relaxed font-normal">
-                            Spanning <strong>11+ broad categories</strong> including technology, engineering, design, business, content, and social impact.
+                            Spanning <strong>25+ industry categories</strong> with curated learning modules, notes, videos, and one Final Project.
                           </p>
                         </div>
                       </div>
 
                       {/* Feature 2 */}
-                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-indigo-500/20 transition-all duration-300">
-                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-200/30 dark:border-indigo-800/30 flex-shrink-0 mt-0.5">
+                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-purple-500/25 transition-all duration-300">
+                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-purple-50 dark:bg-purple-950/50 text-[#6D00CC] dark:text-purple-400 border border-purple-200/30 dark:border-purple-800/30 flex-shrink-0 mt-0.5">
                           <Users className="h-4 w-4 sm:h-5 sm:w-5" />
                         </div>
                         <div>
-                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">Open to All Streams</h4>
+                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">Flexible Self-Paced Growth</h4>
                           <p className="text-muted-foreground text-[11px] sm:text-xs leading-relaxed font-normal">
-                            Designed for students of <strong>all branches and degrees</strong>. Focuses on guided learning, hands-on practice, and mentor-led growth.
+                            Learn at your own pace with structured roadmaps, continuous feedback, and an option to continue into the free PGT Internship.
                           </p>
                         </div>
                       </div>
 
                       {/* Feature 3 */}
-                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-indigo-500/20 transition-all duration-300">
-                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-indigo-50 dark:bg-indigo-950/50 text-indigo-600 dark:text-indigo-400 border border-indigo-200/30 dark:border-indigo-800/30 flex-shrink-0 mt-0.5">
+                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-purple-500/25 transition-all duration-300">
+                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-purple-50 dark:bg-purple-950/50 text-[#6D00CC] dark:text-purple-400 border border-purple-200/30 dark:border-purple-800/30 flex-shrink-0 mt-0.5">
                           <Award className="h-4 w-4 sm:h-5 sm:w-5" />
                         </div>
                         <div>
                           <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">Verified Certification</h4>
                           <p className="text-muted-foreground text-[11px] sm:text-xs leading-relaxed font-normal">
-                            Earn an official certificate of completion and verified performance badges from PGT Global Network.
+                            Receive your official Mentee ID Card, Certificate of Completion, and Completion Letter verifiable online.
                           </p>
                         </div>
                       </div>
-
                     </div>
                   </div>
 
-                  {/* CTA Button - Direct External Link */}
+                  {/* CTA Button - Direct External Link in New Tab */}
                   <div className="pt-2 relative z-10">
                     <a
                       href="https://mentorship.pgtglobalnetwork.com"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full group/btn relative overflow-hidden bg-gradient-to-r from-indigo-600 via-indigo-600 to-blue-600 text-white px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl font-semibold text-xs sm:text-sm hover:shadow-lg hover:shadow-indigo-500/25 active:scale-[0.98] hover:scale-[1.01] transition-all duration-300 inline-flex items-center justify-center gap-2"
+                      className="w-full group/btn relative overflow-hidden bg-gradient-to-r from-[#6D00CC] via-purple-600 to-violet-600 text-white px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl font-semibold text-xs sm:text-sm hover:shadow-lg hover:shadow-purple-500/25 active:scale-[0.98] hover:scale-[1.01] transition-all duration-300 inline-flex items-center justify-center gap-2"
                     >
                       <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover/btn:animate-shimmer-btn pointer-events-none" />
-                      Explore Mentorship
+                      Explore Mentorship Portal
                       <ExternalLink className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                     </a>
                   </div>
                 </div>
-
               </div>
             </AnimatedCard>
 
-            {/* Internship Program Card */}
+            {/* Internship Program Card (Emerald Green Theme) */}
             <AnimatedCard animation="fadeIn" delay={150}>
-              <div className="bg-card border border-border rounded-2xl sm:rounded-3xl shadow-xl shadow-slate-950/5 dark:shadow-none hover:border-blue-500/30 hover:shadow-2xl hover:shadow-blue-500/10 hover:-translate-y-1.5 transition-all duration-300 relative overflow-hidden group flex flex-col justify-between h-full">
+              <div className="bg-card border border-border rounded-2xl sm:rounded-3xl shadow-xl shadow-slate-950/5 dark:shadow-none hover:border-emerald-500/40 dark:hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-500/10 hover:-translate-y-1.5 transition-all duration-300 relative overflow-hidden group flex flex-col justify-between h-full">
                 {/* Top Accent Gradient Bar */}
-                <div className="h-1.5 w-full bg-gradient-to-r from-blue-600 via-sky-500 to-indigo-600" />
-                
-                {/* Ambient glow */}
-                <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/5 rounded-full blur-3xl pointer-events-none group-hover:opacity-100 opacity-40 transition-opacity duration-500" />
+                <div className="h-1.5 w-full bg-gradient-to-r from-[#029A35] via-emerald-500 to-green-500" />
 
-                <div className="p-5 sm:p-8 md:p-10 flex flex-col justify-between flex-grow">
+                {/* Ambient glow */}
+                <div className="absolute top-0 right-0 w-64 h-64 bg-emerald-500/5 dark:bg-emerald-500/10 rounded-full blur-3xl pointer-events-none group-hover:opacity-100 opacity-50 transition-opacity duration-500" />
+
+                <div className="p-5 sm:p-8 md:p-10 flex flex-col justify-between flex-grow relative z-10">
                   <div>
-                    {/* Badge row */}
-                    <div className="flex flex-wrap items-center justify-between gap-2 mb-5 sm:mb-6">
-                      <span className="inline-flex items-center gap-1.5 bg-blue-50 dark:bg-blue-950/30 text-blue-700 dark:text-blue-400 text-[11px] sm:text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider border border-blue-200/40 dark:border-blue-800/40">
-                        <Briefcase className="h-3.5 w-3.5" />
-                        Internship Program
-                      </span>
-                      <span className="text-[10px] sm:text-xs font-semibold text-muted-foreground/60 uppercase tracking-wider">PGT Careers</span>
+                    {/* Branded Logo & Badge Row */}
+                    <div className="flex flex-wrap items-center justify-between gap-3 mb-5 sm:mb-6">
+                      <div className="flex items-center gap-3">
+                        <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white dark:bg-slate-900/80 border border-emerald-200/60 dark:border-emerald-700/50 shadow-md shadow-emerald-500/10 flex items-center justify-center p-2 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                          <img
+                            src="/programs/pgt-internship-logo.png"
+                            alt="PGT Internship"
+                            className="w-full h-full object-contain"
+                          />
+                        </div>
+                        <div>
+                          <span className="inline-flex items-center gap-1.5 bg-emerald-50 dark:bg-emerald-950/30 text-[#029A35] dark:text-emerald-400 text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider border border-emerald-200/50 dark:border-emerald-800/40">
+                            <Briefcase className="h-3 w-3" />
+                            Internship Program
+                          </span>
+                          <div className="text-[11px] font-semibold text-emerald-600/80 dark:text-emerald-400/80 uppercase tracking-widest mt-1">
+                            Applied Potential
+                          </div>
+                        </div>
+                      </div>
                     </div>
 
                     {/* Header */}
-                    <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-foreground mb-2.5 sm:mb-3 tracking-tight group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors duration-300">
-                      {getTranslation("careers.internshipTitle", "Explore Internship Program")}
+                    <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-foreground mb-2.5 sm:mb-3 tracking-tight group-hover:text-[#029A35] dark:group-hover:text-emerald-400 transition-colors duration-300">
+                      {getTranslation("careers.internshipTitle", "PGT Internship Program")}
                     </h3>
 
                     {/* Intro */}
                     <p className="text-muted-foreground text-xs sm:text-sm md:text-base leading-relaxed mb-6 sm:mb-8 font-normal">
-                      Gain practical experience, work on real-world projects, and collaborate with PGT Global Network teams to <span className="font-semibold text-blue-600 dark:text-blue-400">accelerate your career</span>.
+                      An execution-first internship built around Mini Projects, Mega Projects, and Research Work to <span className="font-semibold text-[#029A35] dark:text-emerald-400">accelerate your career</span>.
                     </p>
 
                     {/* Feature Items List */}
                     <div className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
-                      
                       {/* Feature 1 */}
-                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-blue-500/20 transition-all duration-300">
-                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 border border-blue-200/30 dark:border-blue-800/30 flex-shrink-0 mt-0.5">
+                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-emerald-500/25 transition-all duration-300">
+                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-[#029A35] dark:text-emerald-400 border border-emerald-200/30 dark:border-emerald-800/30 flex-shrink-0 mt-0.5">
                           <Briefcase className="h-4 w-4 sm:h-5 sm:w-5" />
                         </div>
                         <div>
-                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">Practical Real-World Experience</h4>
+                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">3-Phase Real Execution</h4>
                           <p className="text-muted-foreground text-[11px] sm:text-xs leading-relaxed font-normal">
-                            Work directly on <strong>live projects, campaigns, and digital platforms</strong> with global reach and measurable impact.
+                            Progress through a <strong>Mini Project, Mega Project, and Research-Based Work</strong> across 330+ specialized domains.
                           </p>
                         </div>
                       </div>
 
                       {/* Feature 2 */}
-                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-blue-500/20 transition-all duration-300">
-                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 border border-blue-200/30 dark:border-blue-800/30 flex-shrink-0 mt-0.5">
+                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-emerald-500/25 transition-all duration-300">
+                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-[#029A35] dark:text-emerald-400 border border-emerald-200/30 dark:border-emerald-800/30 flex-shrink-0 mt-0.5">
                           <Target className="h-4 w-4 sm:h-5 sm:w-5" />
                         </div>
                         <div>
-                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">Diverse Domain Roles</h4>
+                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">25+ Multidisciplinary Categories</h4>
                           <p className="text-muted-foreground text-[11px] sm:text-xs leading-relaxed font-normal">
-                            Opportunities across <strong>Tech, Creative Media, Operations, Strategy, PR, and Content Creation</strong>.
+                            Opportunities across <strong>Engineering, AI, Design, Finance, Law, Business, Healthcare, and Media</strong>.
                           </p>
                         </div>
                       </div>
 
                       {/* Feature 3 */}
-                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-blue-500/20 transition-all duration-300">
-                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-blue-50 dark:bg-blue-950/50 text-blue-600 dark:text-blue-400 border border-blue-200/30 dark:border-blue-800/30 flex-shrink-0 mt-0.5">
+                      <div className="flex items-start gap-3 sm:gap-4 p-3 sm:p-4 rounded-xl sm:rounded-2xl bg-muted/40 border border-border/60 hover:bg-muted/70 hover:border-emerald-500/25 transition-all duration-300">
+                        <div className="p-2 sm:p-2.5 rounded-lg sm:rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-[#029A35] dark:text-emerald-400 border border-emerald-200/30 dark:border-emerald-800/30 flex-shrink-0 mt-0.5">
                           <Award className="h-4 w-4 sm:h-5 sm:w-5" />
                         </div>
                         <div>
-                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">Official Credentials & Certification</h4>
+                          <h4 className="font-bold text-foreground text-xs sm:text-sm mb-0.5 sm:mb-1">Official Credentials &amp; Verification</h4>
                           <p className="text-muted-foreground text-[11px] sm:text-xs leading-relaxed font-normal">
-                            Receive official <strong>Internship Completion Certificates, recommendation letters</strong>, and performance recognition.
+                            Receive your <strong>Intern ID Card, Completion Certificate, Attendance Certificate, and discretionary LOR</strong>.
                           </p>
                         </div>
                       </div>
-
                     </div>
                   </div>
 
-                  {/* CTA Button - Direct External Link */}
+                  {/* CTA Button - Direct External Link in New Tab */}
                   <div className="pt-2 relative z-10">
                     <a
                       href="https://internship.pgtglobalnetwork.com"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full group/btn relative overflow-hidden bg-gradient-to-r from-blue-600 via-blue-600 to-indigo-600 text-white px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl font-semibold text-xs sm:text-sm hover:shadow-lg hover:shadow-blue-500/25 active:scale-[0.98] hover:scale-[1.01] transition-all duration-300 inline-flex items-center justify-center gap-2"
+                      className="w-full group/btn relative overflow-hidden bg-gradient-to-r from-[#029A35] via-emerald-600 to-green-600 text-white px-5 sm:px-6 py-3 sm:py-3.5 rounded-xl font-semibold text-xs sm:text-sm hover:shadow-lg hover:shadow-emerald-500/25 active:scale-[0.98] hover:scale-[1.01] transition-all duration-300 inline-flex items-center justify-center gap-2"
                     >
                       <span className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover/btn:animate-shimmer-btn pointer-events-none" />
-                      Explore Internship
+                      Explore Internship Portal
                       <ExternalLink className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                     </a>
                   </div>
                 </div>
-
               </div>
             </AnimatedCard>
           </div>
