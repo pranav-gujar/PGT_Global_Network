@@ -110,6 +110,19 @@ const Timeline = () => {
         'Focusing on empowering thousands more students this year'
       ]),
       stats: { participants: 10000, programs: 6, successStories: 200 }
+    },
+    {
+      year: '2026',
+      title: getTranslation('timeline.milestones.2026.title', 'Expanding the Digital & Learning Ecosystem'),
+      description: getTranslation('timeline.milestones.2026.description', 'PGT Global Network launched dedicated career and technology platforms, uniting structured mentorship, hands-on internships, and digital ventures under one ecosystem.'),
+      icon: Globe,
+      achievements: getTranslation('timeline.milestones.2026.achievements', [
+        'Launched dedicated PGT Internship & PGT Mentorship portals across 25+ categories and 330+ specialized domains',
+        'Scaled PGT Technologies & PGT Publications ventures with unified digital platforms',
+        'Continued Happy Eco Diwali (8th edition) and community-driven youth initiatives',
+        'Strengthened credential verification and guided learning-to-internship pathways for students'
+      ]),
+      stats: { participants: 15000, programs: 8, successStories: 350 }
     }
   ];
 
